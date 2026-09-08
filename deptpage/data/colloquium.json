@@ -93,6 +93,17 @@
             "title": "",
             "abstract": "",
             "bio": ""
+        },
+        {
+            "title": "Challenges and Opportunities in Software Development in the AI Era",
+            "abstract": "AI is transforming every stage of the software lifecycle, from writing and reviewing code to testing, documentation and deployment. This talk looks at what this shift means in practice: where AI genuinely accelerates development and where it introduces new risks, such as unverified generated code, growing technical debt and shifting team roles. It also explores the opportunities the AI era opens up,  faster prototyping, automated quality assurance and entirely new product categories, and what skills and practices development teams need to stay effective and competitive. The talk also tackles the industry's unspoken question: 'AI writes code faster than ever. Who's checking it?' and shares practical ways to answer it.",
+            "speaker": "Péter Ekler",
+            "affiliation": "AIT Budapest",
+            "bio": "Dr. Péter Ekler is an Associate Professor at the Budapest University of Technology and Economics (BME), where he leads the Applied AI research group at the Department of Automation and Applied Informatics, and serves as Co-Academic Director of AIT-Budapest. He co-founded AutSoft, a Hungarian software company he helped grow to 150 people as CTO before its acquisition by Zenitech, where he now works as an emerging technology strategist. His research focuses on applied artificial intelligence, including large language models, agentic AI, computer vision and AI-driven code quality and he has authored more than 140 publications. With over 15 years of teaching experience in mobile and AI-based software development and close collaborations with industry partners across finance, engineering and healthcare, he brings a rare combination of academic depth and hands-on industry leadership to the conversation about how AI is reshaping software development and enterprise workflows.",
+            "photo": "/images/colloquium/ekler.jpg",
+            "date": "October 30, 2026",
+            "time": "",
+            "location": ""
         }
     ]
 }
