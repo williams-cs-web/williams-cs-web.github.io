@@ -86,7 +86,7 @@ const StudentLife = ({ style, onClick, showSidebar }) => {
             <div className="eyebrow">Student Groups</div>
           </div>
 
-          <div style={{ display: 'flex', flexFlow: 'column nowrap', gap: '16px', marginTop: '20px', maxWidth: '780px' }}>
+          <div style={{ display: 'flex', flexFlow: 'column nowrap', gap: '16px', marginTop: '20px' }}>
             {groups.map((group) => (
               <GroupCard key={group.name} group={group} />
             ))}
