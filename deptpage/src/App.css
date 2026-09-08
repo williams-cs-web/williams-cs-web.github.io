@@ -650,8 +650,6 @@ a.nostyle:visited {
 }
 
 .explore-tile:hover {
-  outline: 3px solid var(--color-gold);
-  outline-offset: 2px;
   font-family: 'Luckiest Guy', var(--font-display) !important;
   font-size: 24px !important;
 }
@@ -1013,5 +1011,11 @@ a.nostyle:visited {
 @media (max-width: 360px) {
   .explore-tile:hover {
     font-size: 11px !important;
+  }
+
+  /* "colloquium" still slightly overflows its own pill at 13px this
+     narrow, even after moving it to the wider second row. */
+  .topmenu {
+    font-size: 11px;
   }
 }
