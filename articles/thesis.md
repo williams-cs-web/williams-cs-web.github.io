@@ -2,6 +2,14 @@ The Computer Science Department offers majors the opportunity to pursue a yearlo
 
 The thesis itself is the most important component of honors work. It should be a significant piece of written work that places the project in the context of previous research, explains the student’s original contributions and results, and discusses remaining questions or future work. Depending on the area, the project may also involve substantial software development.
 
+**AI Policy for CS theses:** An honors thesis is the capstone experience of a student's computer science journey at Williams. Although the written thesis is the final product, the primary purpose is to learn to conduct independent research, develop original ideas, deepen intellectual understanding, and communicate findings effectively.  AI use can undermine these goals by replacing the intellectual process through which students learn.  We therefore expect all thesis students to adhere to the following guidelines on the use of AI.  
+
+- **Thesis writing.**  Students are required to write their thesis independently and in their own words.  AI tools may not be used to generate any text included in the thesis. The use of AI tools is permitted for minor copyediting.
+- **Intellectual merit.**  The intellectual contributions of the thesis research must be achieved without the assistance of AI tools, except in cases where the goal is to investigate the properties of an AI system or algorithm.
+- **Disclosure.**  Students may use AI as a research tool only at the discretion and explicit direction of their thesis advisor.  All AI use must be disclosed in a dedicated statement in the thesis. 
+
+
+
 **Getting started**: Students considering honors should begin talking with faculty members during their junior year, ideally well before spring registration. These conversations are an opportunity to learn about possible projects and find a faculty member whose interests are a good match. Students interested in pursuing honors must also submit a research application by the announced deadline.
 
 Once a student and faculty advisor agree on a project, the student registers for **CSCI 493–W031–494** for senior year. Note: Courses with **9 as the middle digit** (including thesis courses) cannot be counted as a major requirement.
@@ -35,3 +43,4 @@ Here are this year's deadlines:
 | **Friday, May 14, 2027**                   | Revised final thesis due to the department                                                                                                            |
 | **Monday, May 17 & Tuesday, May 18, 2027** | Thesis defenses                                                                                                                                       |
 | **Monday, May 24, 2027**                   | Thesis due to the library                                                                                                                             |
+
