@@ -61,9 +61,9 @@
             "photo": "/images/colloquium/plantinga.jpg",
             "time": "4:15pm",
             "location": "Bronfman Auditorium",
-            "title": "",
-            "abstract": "",
-            "bio": ""
+            "title": "Are stable communities healthy communities? Thinking statistically about the human microbiome.",
+            "abstract": "The human microbiome (the set of bacteria that live in and on a person) influences human health in a variety of ways. In addition to the abundance of “good” or “bad” bacteria, scientists wonder whether instability in the microbiome may be associated with disease. In this talk, we explore ways to turn this scientific question into a statistical one and propose statistical models to help answer it.",
+            "bio": "Anna Plantinga is an associate professor of Statistics, specializing in developing statistical methods for analyzing human microbiome data across time. Professor Plantinga joined Williams in 2018."
         },
         {
             "date": "November 12, 2026",
