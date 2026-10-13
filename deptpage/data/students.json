@@ -49,13 +49,33 @@
             "leadership": [
                 {
                     "name": "Jenny Patel",
-                    "year": "27",
+                    "year": "2027",
                     "photo": "/images/students/patel.jpg"
                 },
                 {
-                    "name": "",
-                    "year": "",
-                    "photo": ""
+                    "name": "Sokpean Uy",
+                    "year": "2027",
+                    "photo": "/images/students/sokpean.jpg"
+                },
+                {
+                    "name": "Amanuel Adamu",
+                    "year": "2029",
+                    "photo": "/images/students/adamu-2.jpg"
+                },
+                {
+                    "name": "Lucy Carrel",
+                    "year": "2029",
+                    "photo": "/images/students/carrel.jpg"
+                },
+                {
+                    "name": "Adolf Lobowicz",
+                    "year": "2030",
+                    "photo": "/images/students/lobowicz.jpg"
+                },
+                {
+                    "name": "Kaira Rawert",
+                    "year": "2030",
+                    "photo": "/images/students/rawert.jpg"
                 }
             ]
         },
