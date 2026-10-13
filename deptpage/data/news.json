@@ -34,6 +34,15 @@
             "photo": "/images/misc/danyluk-memorial.jpg",
             "article": "articles/andrea-memorial-minute.md",
             "teaser": "Remembering Andrea P. Danyluk, Professor of Computer Science Emerita and the first woman hired into the department's faculty."
+        },
+        {
+            "date": "October 13, 2026",
+            "title": "UniCS C-Blings Program",
+            "photo": "",
+            "thumbnail": "",
+            "teaser": "Apply to be mentor or a mentee!",
+            "article": "articles/unics-c-blings-program.md",
+            "id": "article-unics-c-blings-program"
         }
     ]
 }
