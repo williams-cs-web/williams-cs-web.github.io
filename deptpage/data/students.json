@@ -46,7 +46,18 @@
             "details": [
                 "Underrepresented Identities in Computer Science (UnICS) seeks to create a safe, reliable, and productive environment within Williams College’s Computer Science department for all current and prospective majors, but especially for underrepresented identities. UnICS recognizes that everyone’s experiences are unique. For this reason, UnICS provides a comfortable environment for students to freely discuss their concerns about the department with each other. Moreover, through dinners, talks, and campus events, UnICS seeks to raise awareness of the problems that currently face minorities in the field of Computer Science and encourages discussion and action to solve them."
             ],
-            "leadership": []
+            "leadership": [
+                {
+                    "name": "Jenny Patel",
+                    "year": "27",
+                    "photo": "/images/students/patel.jpg"
+                },
+                {
+                    "name": "",
+                    "year": "",
+                    "photo": ""
+                }
+            ]
         },
         {
             "abbreviation": "WiCS",
