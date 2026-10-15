@@ -344,17 +344,6 @@
             "webpage": "https://catalog.williams.edu/csci/detail/?strm=1273&cn=361&crsid=010814&req_year=0"
         },
         {
-            "id": "s27-csci375-1",
-            "course": "CSCI 375",
-            "semester": "Spring 2027",
-            "sectionNumber": "1",
-            "instructors": [
-                "Katie Keith"
-            ],
-            "lecture": "TuTh 830-945am",
-            "webpage": "https://catalog.williams.edu/csci/detail/?strm=1273&cn=375&crsid=020558&req_year=0"
-        },
-        {
             "id": "s27-csci379-1",
             "course": "CSCI 379",
             "semester": "Spring 2027",
