@@ -1,3 +1,3 @@
 Welcome to the Williams College Computer Science Department. Our faculty have expertise in artificial intelligence, natural language processing, algorithms, theory, distributed systems, storage, robotics, and programming languages.
 
-Students can enter the curriculum through introductory courses in programming, data science, and other areas of computing. Our major provides both a solid foundation in the core concepts of our discipline and the opportunity to explore topics in-depth in our many electives.
+Our mission is to provide the finest possible computer science education to our students. We strive to enable all students, non-majors and majors alike, to understand the core ideas of, utilize the tools from, and contribute to future advances in computer science.
