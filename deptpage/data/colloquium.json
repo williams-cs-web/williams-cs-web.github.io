@@ -126,6 +126,17 @@
             "date": "March 5, 2027",
             "time": "",
             "location": ""
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "Adam Aviv",
+            "affiliation": "George Washington University",
+            "bio": "",
+            "photo": "/images/colloquium/adamaviv.jpg",
+            "date": "March 12, 2027",
+            "time": "",
+            "location": ""
         }
     ]
 }
