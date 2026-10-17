@@ -159,6 +159,28 @@
             "date": "February 5, 2027",
             "time": "",
             "location": ""
+        },
+        {
+            "title": "Thesis Proposals, Part One",
+            "abstract": "Computer Science honors students will present their thesis proposals and discuss their research. CS colloquium credit will be awarded for attendance.",
+            "speaker": "CS Honors Students",
+            "affiliation": "Williams College",
+            "bio": "",
+            "photo": "/images/colloquium/squid1.jpg",
+            "date": "February 19, 2027",
+            "time": "",
+            "location": ""
+        },
+        {
+            "title": "Thesis Proposals, Part 2",
+            "abstract": "Computer Science honors students will present their thesis proposals and discuss their research. CS colloquium credit will be awarded for attendance.\n",
+            "speaker": "CS Honors Students",
+            "affiliation": "Williams College",
+            "bio": "",
+            "photo": "/images/colloquium/squid2.jpg",
+            "date": "February 26, 2027",
+            "time": "",
+            "location": ""
         }
     ]
 }
