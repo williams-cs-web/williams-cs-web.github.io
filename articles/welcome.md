@@ -1,3 +1,3 @@
 Welcome to the Williams College Computer Science Department. Our faculty specialize in artificial intelligence, natural language processing, algorithms, theory, distributed systems, storage, robotics, and programming languages.
 
-Our mission is to provide the finest possible computer science education. We strive to enable all students, non-majors and majors alike, to understand the core ideas of, utilize the tools from, and contribute to future advances in computer science.
+Our mission is to provide the finest possible undergraduate computer science education.
