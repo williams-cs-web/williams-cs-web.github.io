@@ -104,6 +104,28 @@
             "date": "October 30, 2026",
             "time": "",
             "location": ""
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "Adam Lechowicz",
+            "affiliation": "University of Massachusetts, Amherst",
+            "bio": "",
+            "photo": "/images/colloquium/lechowicz.jpg",
+            "date": "December 4, 2026",
+            "time": "",
+            "location": ""
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "Gautam Kamath",
+            "affiliation": "Courant Institute, NYU",
+            "bio": "",
+            "photo": "/images/colloquium/gautam.jpg",
+            "date": "March 5, 2027",
+            "time": "",
+            "location": ""
         }
     ]
 }
