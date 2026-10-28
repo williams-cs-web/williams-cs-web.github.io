@@ -43,6 +43,15 @@
             "teaser": "Apply to be a mentor or a mentee!",
             "article": "articles/unics-c-blings-program.md",
             "id": "article-unics-c-blings-program"
+        },
+        {
+            "date": "October 28, 2026",
+            "title": "Apply to be a Teaching Assistant for Spring 2027!",
+            "photo": "/images/misc/ward-lab.jpg",
+            "thumbnail": "/images/misc/apple.jpg",
+            "teaser": "",
+            "article": "articles/apply-to-be-a-teaching-assistant-for-spring-2027.md",
+            "id": "article-apply-to-be-a-teaching-assistant-for-spring-2027"
         }
     ]
 }
