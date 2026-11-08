@@ -90,9 +90,9 @@
             "speaker": "Lucas Estrada '19",
             "affiliation": "Harvard University",
             "photo": "/images/colloquium/estrada.jpg",
-            "title": "",
-            "abstract": "",
-            "bio": ""
+            "title": "Estimating methane emissions from space with atmospheric modeling and machine learning",
+            "abstract": "Methane is a powerful greenhouse gas responsible for approximately 30% of present-day global warming. Its strong warming effect and relatively short atmospheric lifetime make reducing methane emissions an effective pathway to slow warming in the near term. Yet uncertainties in the magnitude and distribution of emissions limit our ability to identify mitigation opportunities and track progress. Satellites offer an opportunity to monitor methane globally, but they observe atmospheric concentrations rather than emissions directly. Inferring the underlying sources requires accounting for how gases are transported through the atmosphere in an inverse problem that brings together atmospheric modeling, Bayesian statistics, and high-performance computing.\n\nIn this talk, I will introduce how satellites observe methane and how we combine these observations with atmospheric transport models to estimate emissions and improve existing inventories. I will then discuss how machine learning can accelerate this process by learning approximations to computationally expensive atmospheric simulations. Together, these approaches offer a path toward a global emissions monitoring system that can provide insights on methane emissions and mitigation efforts.\n",
+            "bio": "Lucas Estrada is a PhD candidate in Environmental Science and Engineering at Harvard University and a 2019 Williams graduate with a BA in Geoscience and Computer Science. His research combines satellite observations, atmospheric modeling, and machine learning to measure greenhouse gas emissions and understand how they change over time. He develops open-source tools that have been widely adopted by researchers and stakeholders to translate satellite measurements into emission estimates, with a focus on making these calculations faster and more accessible. Prior to his PhD, Lucas worked as a software engineer in industry and a scientific programmer supporting atmospheric research."
         },
         {
             "title": "Challenges and Opportunities in Software Development in the AI Era",
