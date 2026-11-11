@@ -55,10 +55,10 @@
         },
         {
             "date": "November 10, 2026",
-            "title": "Reflections from Tapia, by Amanuel Adamu '29",
+            "title": "Reflections from Tapia",
             "photo": "/images/misc/Tapia.jpg",
             "thumbnail": "/images/misc/Tapia-2.jpg",
-            "teaser": "",
+            "teaser": "Amanuel Adamu '29 reflects on his experiences at the ACM Richard Tapia Celebration of Diversity in Computing.",
             "article": "articles/reflections-from-tapia-by-amanuel-adamu-29.md",
             "id": "article-reflections-from-tapia-by-amanuel-adamu-29"
         }
