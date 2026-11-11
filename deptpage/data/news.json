@@ -52,6 +52,15 @@
             "teaser": "Deadline to apply: Friday, November 6",
             "article": "articles/apply-to-be-a-teaching-assistant-for-spring-2027.md",
             "id": "article-apply-to-be-a-teaching-assistant-for-spring-2027"
+        },
+        {
+            "date": "November 10, 2026",
+            "title": "Reflections from Tapia, by Amanuel Adamu '29",
+            "photo": "/images/misc/Tapia.jpg",
+            "thumbnail": "/images/misc/Tapia-2.jpg",
+            "teaser": "",
+            "article": "articles/reflections-from-tapia-by-amanuel-adamu-29.md",
+            "id": "article-reflections-from-tapia-by-amanuel-adamu-29"
         }
     ]
 }
