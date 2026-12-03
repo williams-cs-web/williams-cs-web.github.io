@@ -67,7 +67,7 @@
             "title": "Nate Chambers Wins Best Paper Award at International NLP Workshop",
             "photo": "/images/misc/wnut.jpg",
             "thumbnail": "/images/misc/ed_griffin.jpg",
-            "teaser": "The paper investigates the robustness of large language models (LLMs) when presented with text containing visually similar but distinct characters.",
+            "teaser": "The paper investigates the robustness of large language models when presented with text containing visually similar but distinct characters.",
             "article": "articles/nate-chambers-wins-best-paper-award-at-international-nlp-wor.md",
             "id": "article-nate-chambers-wins-best-paper-award-at-international-nlp-wor"
         }
