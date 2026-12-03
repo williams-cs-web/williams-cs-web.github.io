@@ -61,6 +61,15 @@
             "teaser": "Amanuel Adamu '29 reflects on his experiences at the ACM Richard Tapia Celebration of Diversity in Computing.",
             "article": "articles/reflections-from-tapia-by-amanuel-adamu-29.md",
             "id": "article-reflections-from-tapia-by-amanuel-adamu-29"
+        },
+        {
+            "date": "December 3, 2026",
+            "title": "Nate Chambers Wins Best Paper Award at International NLP Workshop",
+            "photo": "/images/misc/wnut.jpg",
+            "thumbnail": "/images/misc/ed_griffin.jpg",
+            "teaser": "",
+            "article": "articles/nate-chambers-wins-best-paper-award-at-international-nlp-wor.md",
+            "id": "article-nate-chambers-wins-best-paper-award-at-international-nlp-wor"
         }
     ]
 }
