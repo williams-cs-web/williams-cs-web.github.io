@@ -181,6 +181,61 @@
             "date": "February 26, 2027",
             "time": "",
             "location": ""
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "John MacCormick",
+            "affiliation": "Dickinson College",
+            "bio": "John MacCormick is a Professor of Computer Science at Dickinson College. His work spans artificial intelligence, computer vision, large-scale distributed systems, computer science education, and the public understanding of computer science. He is the author of four books, including Nine Algorithms That Changed the Future and Thinking AI: How Artificial Intelligence Emulates Human Understanding. He holds a doctorate in computer vision from the University of Oxford, and worked at HP Labs and Microsoft Research before joining Dickinson in 2007.",
+            "photo": "/images/colloquium/maccormick.jpg",
+            "date": "April 16, 2027",
+            "time": "",
+            "location": ""
+        },
+        {
+            "title": "Preregistration Infosession",
+            "abstract": "Learn about computer science classes that will be offered in Fall 2027 and meet the professors. Colloquium credit awarded for attendance.",
+            "speaker": "CS Faculty",
+            "affiliation": "Williams College",
+            "bio": "",
+            "photo": "/images/colloquium/fish.jpg",
+            "date": "April 23, 2027",
+            "time": "",
+            "location": ""
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "Russ Cox",
+            "affiliation": "Discovery Loop (Class of '60s Speaker)",
+            "bio": "Russ Cox works at Discovery Loop. He previously worked on the Go programming language at Google, where he was the Go project's technical lead for over a decade, until 2024. His earlier projects include Plan 9 from Bell Labs and Plan 9 from User Space.",
+            "photo": "/images/colloquium/russcox.jpg",
+            "date": "April 29, 2027",
+            "time": "time TBA",
+            "location": "Location TBA"
+        },
+        {
+            "title": "",
+            "abstract": "",
+            "speaker": "Russ Cox",
+            "affiliation": "Discovery Loop (Class of '60s Speaker)",
+            "bio": "Russ Cox works at Discovery Loop. He previously worked on the Go programming language at Google, where he was the Go project's technical lead for over a decade, until 2024. His earlier projects include Plan 9 from Bell Labs and Plan 9 from User Space.",
+            "photo": "/images/colloquium/russcox.jpg",
+            "date": "April 30, 2027",
+            "time": "",
+            "location": ""
+        },
+        {
+            "title": "End of Year Party and Ward Talks",
+            "abstract": "",
+            "speaker": "CS Faculty and Students",
+            "affiliation": "Williams College",
+            "bio": "",
+            "photo": "/images/colloquium/endofyear.jpg",
+            "date": "May 14, 2027",
+            "time": "",
+            "location": ""
         }
     ]
 }
