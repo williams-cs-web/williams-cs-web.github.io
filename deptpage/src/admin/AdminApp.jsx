@@ -33,14 +33,17 @@ const TopBar = () => {
   const { doSave, dirty, saving, status, canSave } = useSaveContext()
   const [publishStatus, setPublishStatus] = useState('idle') // idle | running | success | error
   const [publishLog, setPublishLog] = useState('')
+  const [publishWarnings, setPublishWarnings] = useState([])
 
   const handlePublish = async () => {
     setPublishStatus('running')
     setPublishLog('')
+    setPublishWarnings([])
     try {
       const result = await publish()
       setPublishStatus('success')
       setPublishLog(result.log || '')
+      setPublishWarnings(result.warnings || [])
     } catch (err) {
       setPublishStatus('error')
       setPublishLog(err.log || err.message)
@@ -74,6 +77,12 @@ const TopBar = () => {
         <div className="admin-publish-log">{status}</div>
       ) : null}
       {publishStatus === 'success' && <div className="admin-publish-ok">Published successfully.</div>}
+      {publishWarnings.length > 0 && (
+        <pre className="admin-publish-log">
+          {publishWarnings.map((w) => `Warning: ${w}`).join('\n')}
+          {`\n\n${publishLog}`}
+        </pre>
+      )}
       {publishStatus === 'error' && <pre className="admin-publish-log">{publishLog}</pre>}
     </nav>
   )

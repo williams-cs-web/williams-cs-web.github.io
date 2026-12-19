@@ -18,7 +18,7 @@ There are two places to reach it:
 
   then visit `http://localhost:8043/login`.
 
-In either case: edits **Save** to the local JSON/Markdown files, but that alone doesn't change what visitors see, since most content is bundled into the JS at build time. Use the **Publish to live site** button to commit the change, rebuild the site, commit the rebuilt files, and (best-effort) push to GitHub — that's the step that actually makes it live.
+In either case: edits **Save** to the local JSON/Markdown files, but that alone doesn't change what visitors see, since most content is bundled into the JS at build time. Use the **Publish to live site** button to commit the change, merge in anything newer from GitHub, rebuild the site, commit the rebuilt files, and (best-effort) push to GitHub — that's the step that actually makes it live. If the newer changes on GitHub conflict with yours, it stops with an error and publishes nothing.
 
 A handful of things aren't exposed in the admin forms yet (e.g. a course catalog entry's `icon`) — for those you'll still need to hand-edit the JSON as described below.
 

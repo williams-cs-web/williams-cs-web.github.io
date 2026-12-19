@@ -252,17 +252,21 @@ const handleListImages = async (req, res, subfolder) => {
 // Publishing: most content (everything under data/*.json) is statically
 // imported into the JS bundle at build time, so writing the files alone
 // doesn't change what visitors see. Publish stages+commits the content
-// changes locally, then reruns the same build the deploy script uses, so a
-// bad edit can't leave the live site half-updated: if the build fails,
-// nothing after the commit step touches the served files. It then commits
+// changes locally, merges in anything pushed to GitHub from elsewhere, then
+// reruns the same build the deploy script uses. Conflicting edits or a failed
+// build stop the publish before the built site is replaced. It then commits
 // the rebuilt files and pushes everything to GitHub as an off-machine backup
 // -- best-effort, since the live site has already been updated by the build
 // step by that point, and a flaky network or expired credential shouldn't
 // block an editor from publishing.
-let publishInProgress = false
+//
+// The in-progress flag lives on globalThis because merging a change to this
+// file or vite.config.js makes Vite reload this module mid-publish; a
+// module-level flag would reset and allow a second, overlapping publish.
+const PUBLISH_FLAG = Symbol.for('deptpage.publishInProgress')
 
-const runCommand = (cmd, args, cwd, env = {}) => new Promise((resolve, reject) => {
-  const child = spawn(cmd, args, { cwd, env: { ...process.env, ...env } })
+const runCommand = (cmd, args, cwd, { env = {}, timeout } = {}) => new Promise((resolve, reject) => {
+  const child = spawn(cmd, args, { cwd, timeout, env: { ...process.env, ...env } })
   let output = ''
   child.stdout.on('data', (chunk) => { output += chunk })
   child.stderr.on('data', (chunk) => { output += chunk })
@@ -282,10 +286,36 @@ const hasStagedChanges = async () => {
   }
 }
 
+// Brings in commits pushed from other checkouts, so that the build includes
+// them and the final push isn't rejected. Being unable to reach GitHub only
+// warns, but a failed merge throws, which stops the publish.
+const mergeFromGitHub = async (log, warn) => {
+  try {
+    log.push(await runCommand('git', ['fetch', 'origin', 'main'], REPO_ROOT, { timeout: 30000 }))
+  } catch (err) {
+    warn('could not check GitHub for newer changes, so none were included.', err)
+    return
+  }
+  try {
+    log.push(await runCommand('git', ['merge', '--no-edit', 'FETCH_HEAD'], REPO_ROOT))
+  } catch (err) {
+    // Fails harmlessly if git refused to start the merge at all.
+    await runCommand('git', ['merge', '--abort'], REPO_ROOT).catch(() => {})
+    throw Object.assign(new Error('merge from GitHub failed'), {
+      output: `Nothing was published. The changes on GitHub could not be combined with the edits made here, so someone needs to merge them by hand. Your edits are still saved and committed on this machine.\n\n${err.output || err.message}`,
+    })
+  }
+}
+
 const handlePublish = async (req, res) => {
-  if (publishInProgress) return sendError(res, 409, 'a publish is already in progress')
-  publishInProgress = true
+  if (globalThis[PUBLISH_FLAG]) return sendError(res, 409, 'a publish is already in progress')
+  globalThis[PUBLISH_FLAG] = true
   const log = []
+  const warnings = []
+  const warn = (message, err) => {
+    warnings.push(message)
+    log.push(`warning: ${message}\n${err.output || err.message}`)
+  }
   try {
     log.push(await runCommand('git', ['add', 'deptpage/data', 'articles', 'images'], REPO_ROOT))
     if (await hasStagedChanges()) {
@@ -293,9 +323,12 @@ const handlePublish = async (req, res) => {
     } else {
       log.push('(no content changes to commit)')
     }
+
+    await mergeFromGitHub(log, warn)
+
     // This runs inside Vite's dev server, which sets NODE_ENV=development. The
     // build would inherit that and ship the dev-only admin UI to visitors.
-    log.push(await runCommand('npm', ['run', 'deploy'], DEPTPAGE_DIR, { NODE_ENV: 'production' }))
+    log.push(await runCommand('npm', ['run', 'deploy'], DEPTPAGE_DIR, { env: { NODE_ENV: 'production' } }))
 
     try {
       log.push(await runCommand('git', ['add', '-A', 'index.html', 'assets'], REPO_ROOT))
@@ -303,21 +336,21 @@ const handlePublish = async (req, res) => {
         log.push(await runCommand('git', ['commit', '-m', 'Rebuild site'], REPO_ROOT))
       }
     } catch (err) {
-      log.push(`warning: the site was published, but committing the rebuilt files failed:\n${err.output || err.message}`)
+      warn('the site was published, but committing the rebuilt files failed.', err)
     }
 
     try {
       log.push(await runCommand('git', ['push', 'origin', 'HEAD'], REPO_ROOT))
     } catch (err) {
-      log.push(`warning: git push to GitHub failed (changes are committed locally but not backed up yet):\n${err.output || err.message}`)
+      warn('the site was published, but the push to GitHub failed, so these changes are not backed up there yet.', err)
     }
 
-    sendJson(res, 200, { ok: true, log: log.join('\n---\n') })
+    sendJson(res, 200, { ok: true, warnings, log: log.join('\n---\n') })
   } catch (err) {
     log.push(err.output || err.message)
     sendJson(res, 500, { ok: false, log: log.join('\n---\n'), error: err.message })
   } finally {
-    publishInProgress = false
+    globalThis[PUBLISH_FLAG] = false
   }
 }
 
