@@ -172,7 +172,7 @@ function App() {
         <News
           onClick={handleHubClick}
           layout={getLayout()}
-          howMany={3}
+          howMany={5}
           date={Date.now()}
           style={contentStyle}
           showSidebar={showSidebar}

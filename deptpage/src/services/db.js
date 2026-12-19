@@ -130,6 +130,21 @@ const getSemesters = () => {
   })
 }
 
+// The last day each season counts as current, as [month, day].
+const SEASON_END = { "Winter": [1, 31], "Spring": [5, 31], "Summer": [8, 31], "Fall": [12, 14] }
+
+// The semester the Courses page opens on: the earliest one that isn't over
+// yet, or the most recent one if they all are.
+const getDefaultSemester = (today = new Date()) => {
+  const semesters = getSemesters()
+  const current = semesters.find((semester) => {
+    const [season, year] = semester.split(" ")
+    const [month, day] = SEASON_END[season]
+    return today < new Date(Number(year), month - 1, day + 1)
+  })
+  return current ?? semesters.at(-1)
+}
+
 const getCourseById = courseId => {
   return courses.catalog.find(course => course.id === courseId)
 }
@@ -232,6 +247,7 @@ export default {
   getCatalog,
   getCourseSections,
   getSemesters,
+  getDefaultSemester,
   getCourseById,
   getUpcomingColloquia,
   getColloquiumDisclaimer,

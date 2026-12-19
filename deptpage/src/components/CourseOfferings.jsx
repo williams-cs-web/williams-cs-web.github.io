@@ -91,7 +91,7 @@ const CourseOfferings = ({ style, showSidebar, onClick }) => {
   });
 
   const semesters = DbServices.getSemesters();
-  const [semester, setSemester] = useState(semesters[0]);
+  const [semester, setSemester] = useState(() => DbServices.getDefaultSemester());
 
   const groups = groupSectionsByCourse(DbServices.getCourseSections(semester));
 
