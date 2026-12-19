@@ -254,15 +254,15 @@ const handleListImages = async (req, res, subfolder) => {
 // doesn't change what visitors see. Publish stages+commits the content
 // changes locally, then reruns the same build the deploy script uses, so a
 // bad edit can't leave the live site half-updated: if the build fails,
-// nothing after the commit step touches the served files. It then pushes
-// the commit to GitHub as an off-machine backup -- best-effort, since the
-// live site has already been updated by the build step by that point, and a
-// flaky network or expired credential shouldn't block an editor from
-// publishing.
+// nothing after the commit step touches the served files. It then commits
+// the rebuilt files and pushes everything to GitHub as an off-machine backup
+// -- best-effort, since the live site has already been updated by the build
+// step by that point, and a flaky network or expired credential shouldn't
+// block an editor from publishing.
 let publishInProgress = false
 
-const runCommand = (cmd, args, cwd) => new Promise((resolve, reject) => {
-  const child = spawn(cmd, args, { cwd })
+const runCommand = (cmd, args, cwd, env = {}) => new Promise((resolve, reject) => {
+  const child = spawn(cmd, args, { cwd, env: { ...process.env, ...env } })
   let output = ''
   child.stdout.on('data', (chunk) => { output += chunk })
   child.stderr.on('data', (chunk) => { output += chunk })
@@ -293,7 +293,18 @@ const handlePublish = async (req, res) => {
     } else {
       log.push('(no content changes to commit)')
     }
-    log.push(await runCommand('npm', ['run', 'deploy'], DEPTPAGE_DIR))
+    // This runs inside Vite's dev server, which sets NODE_ENV=development. The
+    // build would inherit that and ship the dev-only admin UI to visitors.
+    log.push(await runCommand('npm', ['run', 'deploy'], DEPTPAGE_DIR, { NODE_ENV: 'production' }))
+
+    try {
+      log.push(await runCommand('git', ['add', '-A', 'index.html', 'assets'], REPO_ROOT))
+      if (await hasStagedChanges()) {
+        log.push(await runCommand('git', ['commit', '-m', 'Rebuild site'], REPO_ROOT))
+      }
+    } catch (err) {
+      log.push(`warning: the site was published, but committing the rebuilt files failed:\n${err.output || err.message}`)
+    }
 
     try {
       log.push(await runCommand('git', ['push', 'origin', 'HEAD'], REPO_ROOT))
